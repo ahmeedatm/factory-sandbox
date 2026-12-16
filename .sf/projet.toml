@@ -1,4 +1,4 @@
-nom = "sf-bac"
+nom = "factory-sandbox"
 prive = false
 test = "python3 -m unittest discover -s tests"
 protege = ["tests/**"]

@@ -3,7 +3,7 @@
 # hors du clone (qui disparaît à la fin du cycle) et attend que le port réponde. La santé, elle, se lit à part.
 set -eu
 
-dest="${TMPDIR:-/tmp}/sf-bac-service"
+dest="${TMPDIR:-/tmp}/factory-sandbox-service"
 mkdir -p "$dest"
 if [ -f "$dest/pid" ]; then
   kill "$(cat "$dest/pid")" 2>/dev/null || true
